@@ -27,34 +27,18 @@
 华视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8
 民视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8
 TVBS新闻,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
-寰宇新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
 TVB Plus,http://167.88.62.43:64012/0.ts
 NOW新闻台,http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
 LIVE三立,https://d2jc41c1shgcol.cloudfront.net/live/setnewsrtmp/playlist.m3u8
 TVBS,http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8
-无线新闻台,http://cc.123.rr.kg/163189/wxxwt
-无线新闻台(北美),http://cdn6.123.rr.kg/163189/wxxwt
 CNA,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
-TVB1,http://cc.123.rr.kg/163189/tvb1
-TVBJ1,http://cc.123.rr.kg/163189/j1
-TVB亚洲武侠,http://cc.123.rr.kg/163189/yzwx
-凤凰中文,http://cc.123.rr.kg/163189/fhzw
-凤凰资讯,http://cc.123.rr.kg/163189/fhzx
-凤凰香港,http://cc.123.rr.kg/163189/fhhk
-华丽翡翠台,http://cc.123.rr.kg/163189/hlfct
-翡翠剧,http://cc.123.rr.kg/163189/tvbd
 明珠台,https://cdn3.indevs.in/stream/tvb/mzt/stream_0.php
 TVB Plus,https://cdn3.indevs.in/stream/tvb/tvbp/stream_0.php?u=admin&p=69fe3eb1f0b037bc2479cb4fbd56551848343f071f939422ef250f04f68b4cee&uid=
 翡翠台,https://cdn3.indevs.in/stream/tvb/fct/stream_0.php?u=admin&p=69fe3eb1f0b037bc2479cb4fbd56551848343f071f939422ef250f04f68b4cee&uid=
 华丽翡翠台,https://cdn3.indevs.in/stream/live/hlt/stream_0.php?u=admin&p=69fe3eb1f0b037bc2479cb4fbd56551848343f071f939422ef250f04f68b4cee&uid=
 翡翠台4K,https://cdn3.indevs.in/stream/tvb/fct4k/stream_0.php
-ViuTV,https://10.fast.hidns.vip/163189/viu/video/index.php
-翡翠台4K,https://cdn3.indevs.in/stream/tvb/fct4k/
-TVB Plus,https://cdn3.indevs.in/stream/tvb/tvbp/
 HOY TV,https://fast.hidns.vip/163189/hoy
 HOY资讯台,https://fast.hidns.vip/163189/hoy78
-ViuTV,https://10.fast.hidns.vip/163189/viu/
-ViuTVsix,https://10.fast.hidns.vip/163189/viu6/
 RTHK31,https://fast.hidns.vip/163189/rthk31
 RTHK32,https://fast.hidns.vip/163189/rthk32
 翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
@@ -86,8 +70,6 @@ ZOO MOO,https://zoomoo-samsungau.amagi.tv:443/playlist1080p.m3u8
 民视新闻,http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8
 台视新闻,http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
 新加坡,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
-亚洲新闻,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
-新唐人,https://ntd02.akamaized.net/HD-NY/tracks-v3a1/mono.m3u8
 Wild TV,https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
 BBC Earth,https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist540p.m3u8
 人间卫视,http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
