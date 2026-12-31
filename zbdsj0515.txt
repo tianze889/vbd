@@ -3236,9 +3236,6 @@ S H E《4EVER世界巡回演唱会 完整版》珍藏版,https://vd3.bdstatic.co
 奥特曼,http://cfss.cc/cdn/huya/23903123.flv
 
 🏀体育频道,#genre#
-CCTV-5,http://204.12.221.218:8181/3m1080p/cctv5.m3u8
-CCTV-5+,http://204.12.221.218:8181/3m1080p/cctv5p.m3u8
-CCTV-16,http://204.12.221.218:8181/3m1080p/cctv16.m3u8
 北京体育休闲,http://114.242.62.109:888/hls/22/index.m3u8
 五星体育,http://38.75.136.137:98/gslb/dsdqpub/wxtyhd.m3u8?auth=testpub
 广东体育,http://198.204.228.26/live/gdty.m3u8
@@ -3250,10 +3247,6 @@ CCTV-16,http://204.12.221.218:8181/3m1080p/cctv16.m3u8
 天津体育,http://38.75.136.137:98/gslb/dsdqpub/tjtv5.m3u8?auth=testpub
 四海钓鱼,http://39.134.240.4/PLTV/2/224/3221226346/index.m3u8
 快乐垂钓,http://39.134.240.4/PLTV/2/224/3221226348/index.m3u8
-劲爆体育,http://t.061899.xyz/tl/dq.php?id=jbty
-红牛运动,http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8
-红牛运动,http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8
-红牛运动,https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
 篮球专场,http://cfss.cc/cdn/huya/27949551.flv
 羽毛球专场,http://cfss.cc/cdn/huya/30806115.flv
 乒乓球专场,http://cfss.cc/cdn/huya/23505696.flv
@@ -8595,4 +8588,3 @@ X档案：我要相信(HD中字),https://vvip.high26-playback.com/20250521/7843_
 黑宅故事2025(HD中字),https://cdn.yzzy29-play.com/20250628/175_82161242/index.m3u8
 黑楼惊魂2025(HD国语),https://cdn.yzzy29-play.com/20250731/443_13f3cf8c/index.m3u8
 黑金亡命徒2025(HD中字),https://cdn.yzzy29-play.com/20250724/404_4f4adcbf/index.m3u8
-
